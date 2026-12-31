@@ -1,8 +1,8 @@
 const NEBULA_ACCESOS = {
-  "version": 2,
+  "version": 1,
   "clients": [
     {
-      "id": "2BL-8F5D1DE87664B7D9A58302A3FA160FE",
+      "id": "NBL-28F5D1DE87664B7D9A58302A3FA160FE",
       "expires": 1800865517838
     },
     {
