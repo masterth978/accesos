@@ -1,5 +1,5 @@
 const NEBULA_ACCESOS = {
-  "version": 1,
+  "version": 2,
   "clients": [
     {
       "id": "2BL-8F5D1DE87664B7D9A58302A3FA160FE",
