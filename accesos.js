@@ -8,6 +8,10 @@ const NEBULA_ACCESOS = {
     {
       "id": "NBL-9D7DCFCE7B784AA7B852B8557241BB31",
       "expires": 2114067161369
+    },
+    {
+      "id": "NBL-8E2269B07CC9434FB76749157B3E3CF2",
+      "expires": 1799463978192
     }
   ]
 };
